@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=00FF9C&background=000000&center=true&vCenter=true&width=800&lines=Computer+Science+Student+%40+5th+Semester;Cyber+Security+Intern+%40+Capregsoft;Cyber+Security+is+my+passion+%F0%9F%9B%A1%EF%B8%8F;Flutter+%26+Dart+App+Developer;Breaking+things+to+build+them+safer" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=00FF9C&background=000000&center=true&vCenter=true&width=800&lines=Computer+Science+Student+%40+5th+Semester;Cyber+Security+is+my+passion+%F0%9F%9B%A1%EF%B8%8F;Flutter+%26+Dart+App+Developer;Breaking+things+to+build+them+safer" alt="Typing SVG">
 
 <br><br>
 
