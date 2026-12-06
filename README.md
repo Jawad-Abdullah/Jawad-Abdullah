@@ -22,7 +22,6 @@
 
 <img src="https://img.shields.io/badge/🎓_Computer_Science-Student-00FF9C?style=flat-square&labelColor=000000">
 <img src="https://img.shields.io/badge/Semester-5th-00E5FF?style=flat-square&labelColor=000000">
-<img src="https://img.shields.io/badge/Interning%20at-Capregsoft%20Pvt%20Ltd-58A6FF?style=flat-square&labelColor=000000">
 <img src="https://img.shields.io/badge/Passion-Cyber%20Security-FF2E63?style=flat-square&labelColor=000000">
 <img src="https://img.shields.io/badge/Also%20Building-Flutter%20Apps-02569B?style=flat-square&labelColor=000000">
 
