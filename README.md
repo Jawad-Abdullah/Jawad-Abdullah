@@ -137,13 +137,7 @@ Working with **Network Security**, **Vulnerability Scanning**, and **Web App Pen
 
 <img src="./divider.svg" width="100%">
 
-## 🏆 Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Jawad-Abdullah&theme=onedark&no-frame=true&no-bg=true&row=1&column=6">
-</p>
-
-<img src="./divider.svg" width="100%">
 
 ## 📫 Let's Connect
 
