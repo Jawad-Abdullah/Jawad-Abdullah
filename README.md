@@ -31,7 +31,7 @@
 
 ## 🙋 About Me
 
-I'm a **Computer Science student** and undergraduate currently gaining hands-on industry experience while building a strong foundation in programming, databases, and mobile app development.
+I'm a **Computer Science student** and undergraduate currently gaining hands-on industry experience while building a strong foundation in programming, databases and mobile app development.
 
 - 🎓 **B.S. Computer Science** — 5th Semester
 - 🛡️ **Cyber Security is my passion**
